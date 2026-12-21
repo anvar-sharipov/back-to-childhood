@@ -3,9 +3,9 @@
 
 1А. Возвращение во двор • 8 секунд • Start 01.png • End пустой
 
-Begin on the exact supplied wide photograph. For the first three seconds keep the camera still. From 0.0 to 3.0 seconds smoothly fade from pure black and white to muted natural 1960s film color. Only saturation changes. Warm clay walls, dusty tan ground, olive green leaves, white scarf, dark dress. Keep this color thereafter. From 3 to 8 seconds glide slowly forward and slightly right toward the tree, keeping the doorway and trunk visible. The one elderly woman at far right remains seated on the very same spot beside the trunk throughout. Her size changes only with perspective, at the same rate as the trunk. She turns her head slightly toward us. Only the leaves stir. One steady uninterrupted take, no zoom, shake, dissolve, duplicate person or cut. Birds, soft leaves, a distant dog, no speech or music.
+Keep the supplied black-and-white photograph as one locked wide shot for the entire take. The distant seated woman stays still beside the small tree at far right. Only a few leaves flutter gently. Preserve the exact framing, trunk, branches, shadows, walls and ground. Quiet birds and breeze.
 
-Проверь весь дубль на четверти скорости. Между стволом и бабушкой сохраняется одно и то же расстояние на земле. Если она удваивается или скользит, повтори 1А с неподвижной камерой. Не подставляй 02.png в End.
+Проба только для проверки геометрии. Если двор меняется, остановись. Для цветовой версии сначала нужна точная цветная копия 01.png без изменения геометрии. Затем используй её как Start с тем же текстом, заменив black-and-white на color. Переход делай на монтаже готового цветного дубля фильтром FFmpeg hue=s='0.5-0.5*cos(PI*min(t/3,1))'. Подъезд камеры пока исключён из пробы.
 
 1Б. Бабушка встаёт • 8 секунд • Start финал 1А • End пустой
 
@@ -36,4 +36,3 @@ Follow his gaze. Hold the pond and the short patch of dirt ending at the second 
 7. Взгляд отца • Start 07.png • End оставь пустым
 
 By the same pond, stay in front of the family. The mother in the white scarf and her son in the patterned shirt at right share a fond glance. He then looks straight back into our lens with a quiet smile of recognition. Ease closer to his face and hold the last two seconds. Keep the other five in natural three-quarter view. Soft water, leaves and one faraway dog bark fading into birds. One continuous 8-second muted color 1960s handheld family movie. Preserve all six identities and clothes. No turns away, waving, cuts, speech, music or text.
-
