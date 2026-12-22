@@ -21,11 +21,11 @@ Image 1 is the yard, image 2 is the face of the grandmother. Create the same yar
 
 Проверь: лицо похоже на refs/grandmother.png, дерево и дом те же, что на 01_color.png, бабушка сидит у ствола.
 
-1. Возвращение во двор • 8 секунд • Start 01.png (чёрно-белый оригинал) • End 01_end.png
+1. Возвращение во двор • 8 секунд • Start 01_color.png • End 01_end.png
 
-The video begins as this exact black-and-white photograph, completely still. Over the first three seconds soft natural 1960s film color slowly seeps into the same image, and by the third second it is in full muted color. As the color arrives the scene comes to life: leaves stir in a light breeze, the two hens peck, and the camera begins a slow, smooth walk across the yard toward the elderly woman sitting on the ground beside the small tree, gradually coming close to her and arriving exactly at the final frame. As we approach she slowly turns her head toward us and smiles softly. She stays seated on the same spot by the trunk the whole time. The house, trees and ground stay solid. One continuous take, no cuts, no dissolve, no zoom jump, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+Muted natural 1960s home movie color, fine film grain. One slow, smooth, continuous dolly shot at constant walking speed across the dusty yard toward the elderly woman sitting on the ground beside the small tree at the right of the adobe house. The movement is spread evenly over the full eight seconds: at four seconds she is still small in the distance, roughly halfway to the final framing, and the camera reaches the final frame only at the very end. The house, the small annex with dry branches on its roof, the doorway and the tree stay the same and only grow with perspective. Leaves stir in a light breeze, the same two hens peck at the left. In the last three seconds she slowly turns her head toward us and smiles softly. She stays seated on the same spot by the trunk the whole time. No cuts, no dissolve, no jump, no zoom, no extra people or animals. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
 
-Принимай дубль, если первая секунда чёрно-белая и совпадает с фото, цвет проявляется плавно за 3 секунды, а бабушка одна и сидит на месте.
+Переход из чёрно-белого в цвет за первые 3 секунды Claude делает сам после генерации (ffmpeg, насыщенность 0 → 1). Первая попытка со Start 01.png ч/б дала резкую смену двора на 0,5–1,5 с и скачок камеры, поэтому цвет в Flow больше не просим.
 
 1Б. Бабушка встаёт • 8 секунд • Extend от дубля 1
 
