@@ -2,8 +2,8 @@
 Лица в генерациях не получились похожими, поэтому людей в кадре нет. Бабушка остаётся только такой, как на настоящем фото: маленький силуэт вдали у дерева, спиной к нам, камера к ней не подъезжает.
 Картинки делаются в ChatGPT, видео в Flow → Frames to Video. Монтаж, переходы цвета, затемнение и склейку делает Claude (ffmpeg), файлы сам берёт из «Загрузок».
 
-1. Двор оживает • готово • takes/1.mp4 (4,75 с)
-Из дубля takes/1_raw.mp4 взяты первые 3,75 с, до того как бабушка поворачивается. Первая секунда — неподвижное чёрно-белое фото, затем двор оживает, к 3,5 с цвет полный, звук плавно входит.
+1. Двор оживает • готово • takes/1.mp4 (9 с)
+Дом с крышей. Из дубля takes/1_raw.mp4 (сцена «1-новый») Claude сделал takes/1.mp4: первая секунда — неподвижное чёрно-белое фото, затем двор оживает, к 3,5 с цвет полный, звук плавно входит. Старая версия без крыши лежит в old/no_roof.
 
 0. Крыша дома • ChatGPT • image = frames/01_color.png • принят frames/01_roof.png
 Пользователь попросил накрыть дом, как накрывали в 1960-х. На исходном снимке верх стен осыпан и дом выглядит без крыши. После этого кадра сцены 1 и 4 генерируются заново со Start 01_roof.png.
@@ -38,7 +38,7 @@ Muted natural 1960s home movie color, fine film grain. A slow gentle camera glid
 
 4. Дом 1 от синего квадрата • 8 секунд • Start 07_house1.png • End пустой
 
-4-0. Кадр 07_house1.png • ChatGPT • image 1 = frames/01_roof.png, image 2 = frames/06_color.png, image 3 = plan_reference.png
+4-0. Кадр 07_house1.png (принят) • ChatGPT • image 1 = frames/01_roof.png, image 2 = frames/06_color.png, image 3 = plan_reference.png
 
 Image 1 is our family house (house 1) seen from the front yard. Image 2 shows the small pond with trees next to it. Image 3 is a hand-drawn map of the place: house 1 in the middle, the blue square marks where we stand now, the small blue rectangle below it is the pond, the dots are trees, the curving line on the left is the dirt road, house 2 is across the road. Create the photo taken from the blue square: we stand at the corner of house 1 next to the dirt road and look along the whole long side of the house. House 1 is on the left, running away from us: the same pale clay walls, the same small windows, the same flat earthen roof on round poplar beams with the beam ends sticking out, the big tree rising behind it. Ahead and slightly to the right lies the small pond with still water and a few trees around it, and the dusty road curves away on the right. Two small hens peck far away near the wall. Muted natural 1960s home movie color, slightly faded and warm, fine film grain, eye-level, wide landscape 16:9. No people, no text, no modern objects.
 
@@ -48,7 +48,7 @@ Muted natural 1960s home movie color, fine film grain. The camera walks slowly a
 
 5. Дом 2 через дорогу • 8 секунд • Start 08_house2.png • End пустой
 
-5-0. Кадр 08_house2.png • ChatGPT • image 1 = frames/01_roof.png, image 2 = plan_reference.png
+5-0. Кадр 08_house2.png (принят) • ChatGPT • image 1 = frames/01_roof.png, image 2 = plan_reference.png
 
 Image 1 is our family house, use it for the building style and colors. Image 2 is a hand-drawn map: we stand at the blue square beside house 1 and look across the curving dirt road toward house 2, the house of my father's brother. Create that view: in the foreground the dusty dirt road curving from left to right; a narrow irrigation canal with water running along the road; across the road a second adobe house in the same style as house 1: pale clay walls, small wooden windows, a wooden door, a flat earthen roof on round poplar beams with the beam ends sticking out; behind and beside it a garden with fruit trees. Late summer daylight. Far down the road, small in the distance, a goat and two sheep walk away; no animals close to us. Muted natural 1960s home movie color, slightly faded and warm, fine film grain, eye-level, wide landscape 16:9. No people, no text, no modern objects.
 
@@ -56,7 +56,7 @@ Image 1 is our family house, use it for the building style and colors. Image 2 i
 
 Muted natural 1960s home movie color, fine film grain. A slow gentle pan from left to right across the dirt road toward the second adobe house with its flat earthen roof, then the camera holds on the house. Far down the road the small goat and two sheep walk away, water trickles in the canal, leaves of the garden stir behind the house. No people, no animals close to the camera. One continuous take, no cuts, no dissolve. Sound, with pauses between the animal voices: a goat and sheep bleating, a dog barking from the yard of the house, a donkey braying far away, a rooster crowing, trickling water, birds, rustling leaves, no speech or music.
 
-6. Прощание с домом • 8 секунд • Start 01_roof.png • End пустой
+6. Прощание с домом • 8 секунд • Start 01_roof.png • End пустой • принят takes/6_raw.mp4
 
 Muted natural 1960s home movie color, fine film grain. The same courtyard and house as in the frame. The camera slowly and smoothly pulls back across the yard, as if walking away while looking back at home. The small figure sitting far away beside the tree at right stays still and tiny in the distance. Leaves stir, the two small hens peck far away, tiny sheep pass along the far edge. Warm late afternoon light. One continuous take, no cuts, no new people. Sound, with pauses between the animal voices: a donkey brays far off, sheep bleat and a goat answers, a dog barks twice, a rooster crows, then only birds and rustling leaves, no speech or music.
 
