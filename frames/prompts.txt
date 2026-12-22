@@ -15,11 +15,11 @@ Colorize this exact black-and-white photograph. Change only color, keep every pi
 - refs/sister_left_dark_floral.png — сестра: тёмное платье в цветах.
 - refs/sister_right_light_floral.png — сестра: светлое платье в цветах.
 
-1-0. Конечный кадр сцены 1 • Flow → Image (Nano Banana) • загрузи 01.png и refs/grandmother.png • сохрани как 01_end.png
+1-0. Конечный кадр сцены 1 • Flow → Image (Nano Banana) • загрузи 01_color.png и refs/grandmother.png • сохрани как 01_end.png
 
 Image 1 is the yard, image 2 is the face of the grandmother. Create the same yard seen from a few steps closer, after the camera walked forward and slightly to the right toward the elderly woman sitting on the ground beside the small tree at the right of the adobe house. Same house, same small tree with the same curved trunk and branches, same dusty ground and grass. She sits on the very same spot by the trunk, now about twice as large, her whole seated body visible in the right third of the frame, head turned toward the camera with a soft calm smile. Her face is exactly the woman from image 2: same face shape, eyes, wrinkles and age, white cap, light headscarf, dark long robe. Muted natural 1960s film color, slightly faded and warm: warm pale clay walls, dusty tan ground, olive green leaves, pale blue sky. 16:9, film grain, eye-level photo. Only one woman, no other people.
 
-Проверь: лицо похоже на refs/grandmother.png, дерево и дом те же, что на 01.png, бабушка сидит у ствола.
+Проверь: лицо похоже на refs/grandmother.png, дерево и дом те же, что на 01_color.png, бабушка сидит у ствола.
 
 1. Возвращение во двор • 8 секунд • Start 01.png (чёрно-белый оригинал) • End 01_end.png
 
