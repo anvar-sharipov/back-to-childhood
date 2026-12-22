@@ -36,7 +36,7 @@ Muted natural 1960s home movie color, fine film grain. A slow gentle camera glid
 
 Маршрут по схеме plan_reference.png: синий кружок (снимок двора, сцена 1) → вдоль стены дома 1 (2) → водоём у дома и сад (3) → синий квадрат у угла дома 1: весь дом 1 с крышей (4) → взгляд через дорогу на дом 2, дом брата отца (5) → прощание (6). Фотографии дома 2 нет, он сделан в том же стиле, что дом 1.
 
-4. Дом 1 от синего квадрата • 8 секунд • Start 07_house1.png • End пустой
+4. Дом 1 от синего квадрата • 8 секунд • Start 07_house1.png • End пустой • принят takes/4.mp4
 
 4-0. Кадр 07_house1.png (принят) • ChatGPT • image 1 = frames/01_roof.png, image 2 = frames/06_color.png, image 3 = plan_reference.png
 
@@ -46,7 +46,7 @@ Image 1 is our family house (house 1) seen from the front yard. Image 2 shows th
 
 Muted natural 1960s home movie color, fine film grain. The camera walks slowly along the long side of the adobe house, the house on the left with its flat earthen roof and beam ends, the small pond with trees ahead on the right. Gentle handheld motion at walking pace. The water ripples softly, leaves stir, two small hens peck far away near the wall. At the end the camera turns slowly to the right toward the dirt road. No people, no animals close to the camera. One continuous take, no cuts, no dissolve. Sound, with pauses between the animal voices: soft footsteps, water lapping, hens clucking, a rooster crowing behind the house, sheep bleating somewhere beyond the garden, birds, rustling leaves, no speech or music.
 
-5. Дом 2 через дорогу • 8 секунд • Start 08_house2.png • End пустой
+5. Дом 2 через дорогу • 8 секунд • Start 08_house2.png • End пустой • принят takes/5.mp4
 
 5-0. Кадр 08_house2.png (принят) • ChatGPT • image 1 = frames/01_roof.png, image 2 = plan_reference.png
 
@@ -62,8 +62,10 @@ Muted natural 1960s home movie color, fine film grain. The same courtyard and ho
 
 Животные: немного, маленькие, вдали. Главное — их голоса: козы, бараны, куры, петухи, ишаки, лай собаки, с паузами между голосами.
 
-7. Звуковая подложка • Flow → Text to Video • 8 секунд • 2–3 дубля • картинка не важна, Claude берёт только звук
+7. Звуковая подложка • принят sound/bed_1.mp4 • Flow → Text to Video • 8 секунд • 2–3 дубля • картинка не важна, Claude берёт только звук
 
 A quiet Central Asian village yard at midday in the 1960s, a static wide shot of adobe walls, a flat earthen roof and fruit trees, nothing moves except leaves. The sound matters most, natural field recording with pauses between the animal voices: a rooster crows, hens cluck and scratch, after a pause a donkey brays far away, sheep and goats bleat in a pasture, a dog barks twice in the distance, sparrows chirp, leaves rustle in a light breeze. No people, no music, no speech.
 
 Монтаж (Claude): 1 → 2 → 3 → 4 → 5 → 6, звук двора с перекрытиями 0,5–1 с, под всеми сценами тихая подложка из сцены 7, голоса животных из дублей не перекрывают друг друга. В последние 3 секунды сцены 6 цвет уходит обратно в чёрно-белое фото, затем плавное затемнение.
+
+Сборка: bash build_film.sh → film/Doroga_domoy.mp4 (47 с). Подложка sound/bed_1 вставлена четыре раза (5, 14, 24, 34 с), чтобы голоса животных звучали весь фильм.
