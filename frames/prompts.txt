@@ -69,3 +69,19 @@ A quiet Central Asian village yard at midday in the 1960s, a static wide shot of
 Монтаж (Claude): 1 → 2 → 3 → 4 → 5 → 6, звук двора с перекрытиями 0,5–1 с, под всеми сценами тихая подложка из сцены 7, голоса животных из дублей не перекрывают друг друга. В последние 3 секунды сцены 6 цвет уходит обратно в чёрно-белое фото, затем плавное затемнение.
 
 Сборка: bash build_film.sh → film/Doroga_domoy.mp4 (47 с). Подложка sound/bed_1 вставлена четыре раза (5, 14, 24, 34 с), чтобы голоса животных звучали весь фильм.
+
+НЕПРЕРЫВНЫЙ ПРОХОД (по просьбе пользователя 22.12.2026)
+Камера идёт без склеек: со двора вокруг дома на задний двор к водоёму, потом через сад к дороге, за которой виден дом 2. Мосты делаются в Flow → Frames to Video: Start = последний кадр предыдущего дубля, End = первый кадр следующего.
+Порядок: 1 (двор) → мост 1 → 2 (вдоль стены) → мост 2 → 3 (водоём и сад) → мост 3 → 5 (дом 2) → 6 (прощание, через растворение). Сцена 4 в проход не входит.
+
+Мост 1 • 8 секунд • Start frames/last_1_raw.png • End frames/05_empty.png
+
+Muted natural 1960s home movie color, fine film grain. One continuous handheld walk at steady walking pace, like a cameraman going around the house to the back yard. The camera keeps walking toward the left corner of the adobe house with the flat earthen roof, passes the corner and turns right into the dusty lane that runs along the long courtyard wall, arriving exactly at the final frame with the wall on the right and a tree on the left. Hens peck far away. No people. No cuts, no dissolve, no jump, no zoom. Sound, with pauses between the animal voices: footsteps on dirt, hens clucking, a rooster crowing far away, a dog barking twice, birds, rustling leaves, no speech or music.
+
+Мост 2 • 8 секунд • Start frames/last_2.png • End frames/06_color.png
+
+Muted natural 1960s home movie color, fine film grain. One continuous handheld walk at steady walking pace into the back yard. The camera keeps walking past the end of the wall toward the small pond among the trees, follows the edge of the water and arrives exactly at the final frame under the fruit trees and the grape trellis, where a goat and sheep graze a little way ahead and a cow stands far away. No people. No cuts, no dissolve, no jump, no zoom. Sound, with pauses between the animal voices: footsteps, soft water lapping, a sheep bleating, a goat answering, birds, rustling leaves, no speech or music.
+
+Мост 3 • 8 секунд • Start frames/last_3.png • End frames/08_house2.png
+
+Muted natural 1960s home movie color, fine film grain. One continuous handheld move: the camera slowly tilts down from the hanging grapes, walks out of the garden past the pond toward the dirt road, turns gently to the left, and across the road and the small irrigation canal the second adobe house with its flat earthen roof comes into view, arriving exactly at the final frame. Far down the road a small goat and two sheep walk away. No people close. No cuts, no dissolve, no jump, no zoom. Sound, with pauses between the animal voices: footsteps on dirt, trickling water in the canal, a donkey braying far away, a dog barking from the second yard, a rooster crowing, birds, rustling leaves, no speech or music.
