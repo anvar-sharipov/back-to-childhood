@@ -9,12 +9,17 @@ Colorize this exact black-and-white photograph. Change only color, keep every pi
 
 1А. Возвращение во двор • 8 секунд • Start 01_color.png • End пустой
 
-Muted natural 1960s home movie color. The camera slowly and steadily moves forward across the dusty yard toward the elderly woman in a white headscarf and dark dress, sitting on the ground beside the small tree to the right of the adobe house. As it advances it drifts gently to the right, keeping her near the right third of the frame. By the end she is about twice as large, still seated in the very same spot next to the tree trunk, and turns her head slightly toward us. The house, the big tree behind it, the walls, the tree trunk and the ground stay solid and unchanged. Leaves stir in a light breeze, two hens peck at the left. One continuous smooth take, no zoom, no cuts, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+Muted natural 1960s home movie color. The shot begins almost frozen, like a still photograph. Over the first three seconds the scene gently comes to life: leaves begin to stir in a light breeze, the two hens at the left start pecking, and the camera begins to move. Then the camera slowly and steadily moves forward across the dusty yard toward the elderly woman in a white headscarf and dark dress, sitting on the ground beside the small tree to the right of the adobe house. As it advances it drifts gently to the right, keeping her near the right third of the frame. By the end she is about twice as large, still seated in the very same spot next to the tree trunk, and turns her head slightly toward us. The house, the big tree behind it, the walls, the tree trunk and the ground stay solid and unchanged. One continuous smooth take, no zoom, no cuts, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
 
 Чёрно-белое начало делай на монтаже, а не в Flow: видеомодель не умеет плавно проявлять цвет и вместо этого меняет кадр. Наложи на готовый дубль 1А фильтр FFmpeg
 ffmpeg -i 1A.mp4 -vf "hue=s='0.5-0.5*cos(PI*min(t/3,1))'" -c:a copy 1A_fade.mp4
-Первый кадр будет чёрно-белым, как исходная фотография, к 3-й секунде цвет станет полным, камера при этом уже едет. В CapCut то же самое: ключевые кадры насыщенности −100 на 0:00 и 0 на 0:03.
+Первый кадр будет чёрно-белым, как исходная фотография, к 3-й секунде цвет станет полным. В CapCut то же самое: ключевые кадры насыщенности −100 на 0:00 и 0 на 0:03.
+Неподвижное начало дубля и переход к цвету идут одновременно: сначала чёрно-белая фотография, за 3 секунды она становится цветной и оживает.
 Если бабушка удваивается, скользит по земле или встаёт, повтори дубль. Не подставляй 02.png в End.
+
+План Б, всё одним дублем в Flow • Start 01.png • End пустой. Пробовать, только если монтаж невозможен, модель часто меняет кадр вместо проявления цвета.
+
+The video begins as this exact black-and-white photograph, completely still. Over the first three seconds soft natural 1960s film color slowly seeps into the same image: warm clay walls, dusty tan ground, olive green leaves, pale blue sky, white headscarf, dark dress. Nothing else changes while the color appears. As the color arrives the scene comes to life: leaves stir, the two hens peck, and the camera slowly moves forward and gently right toward the elderly woman seated beside the small tree. She stays seated in the same spot and turns her head slightly toward us. The house, trees and ground stay unchanged. One continuous take, no cuts, no dissolve, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
 
 1Б. Бабушка встаёт • 8 секунд • Start финал 1А • End пустой
 
