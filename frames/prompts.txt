@@ -1,11 +1,20 @@
 Дорога домой • 16:9 • Flow → Video
 Сначала сделай только 1А. Для 1Б и 2 возьми последний кадр принятого предыдущего дубля без повторного сохранения в JPEG. Соедини по общему кадру без повтора. Звук двора веди непрерывно, с короткими перекрытиями. В конце фильма плавно затемни картинку.
 
-1А. Возвращение во двор • 8 секунд • Start 01.png • End пустой
+1А-0. Цветной стартовый кадр • Flow → Image, редактирование 01.png • сохрани как 01_color.png
 
-Keep the supplied black-and-white photograph as one locked wide shot for the entire take. The distant seated woman stays still beside the small tree at far right. Only a few leaves flutter gently. Preserve the exact framing, trunk, branches, shadows, walls and ground. Quiet birds and breeze.
+Colorize this exact black-and-white photograph. Change only color, keep every pixel of geometry, framing, grain and light identical. Muted natural 1960s film color: warm pale clay walls, dusty tan ground, olive and deep green leaves, soft pale blue sky with white clouds, brown and white hens, the seated woman in a white headscarf and dark dress. Do not add, remove or move anything.
 
-Проба только для проверки геометрии. Если двор меняется, остановись. Для цветовой версии сначала нужна точная цветная копия 01.png без изменения геометрии. Затем используй её как Start с тем же текстом, заменив black-and-white на color. Переход делай на монтаже готового цветного дубля фильтром FFmpeg hue=s='0.5-0.5*cos(PI*min(t/3,1))'. Подъезд камеры пока исключён из пробы.
+Сравни 01_color.png с 01.png наложением. Дом, дерево, бабушка и куры должны стоять на тех же местах. Если что-то сдвинулось, повтори.
+
+1А. Возвращение во двор • 8 секунд • Start 01_color.png • End пустой
+
+Muted natural 1960s home movie color. The camera slowly and steadily moves forward across the dusty yard toward the elderly woman in a white headscarf and dark dress, sitting on the ground beside the small tree to the right of the adobe house. As it advances it drifts gently to the right, keeping her near the right third of the frame. By the end she is about twice as large, still seated in the very same spot next to the tree trunk, and turns her head slightly toward us. The house, the big tree behind it, the walls, the tree trunk and the ground stay solid and unchanged. Leaves stir in a light breeze, two hens peck at the left. One continuous smooth take, no zoom, no cuts, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+
+Чёрно-белое начало делай на монтаже, а не в Flow: видеомодель не умеет плавно проявлять цвет и вместо этого меняет кадр. Наложи на готовый дубль 1А фильтр FFmpeg
+ffmpeg -i 1A.mp4 -vf "hue=s='0.5-0.5*cos(PI*min(t/3,1))'" -c:a copy 1A_fade.mp4
+Первый кадр будет чёрно-белым, как исходная фотография, к 3-й секунде цвет станет полным, камера при этом уже едет. В CapCut то же самое: ключевые кадры насыщенности −100 на 0:00 и 0 на 0:03.
+Если бабушка удваивается, скользит по земле или встаёт, повтори дубль. Не подставляй 02.png в End.
 
 1Б. Бабушка встаёт • 8 секунд • Start финал 1А • End пустой
 
