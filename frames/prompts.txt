@@ -1,66 +1,32 @@
-Дорога домой • 16:9 • всё делается на сайте Flow, без внешнего монтажа
-Порядок: сначала шаг 0 (цветные кадры), потом сцены 1–7 по очереди. Каждую сцену добавляй в Scenebuilder. 1Б, 2, 3 и 4 делай кнопкой Extend от принятого предыдущего дубля: Flow сам продолжит с последнего кадра. 5, 6 и 7 начинай заново со своего цветного кадра. В конце экспортируй всю сцену из Scenebuilder одним файлом.
+Дорога домой • 16:9 • фильм без людей (план изменён 22.12.2026)
+Лица в генерациях не получились похожими, поэтому людей в кадре нет. Бабушка остаётся только такой, как на настоящем фото: маленький силуэт вдали у дерева, спиной к нам, камера к ней не подъезжает.
+Картинки делаются в ChatGPT, видео в Flow → Frames to Video. Монтаж, переходы цвета, затемнение и склейку делает Claude (ffmpeg), файлы сам берёт из «Загрузок».
 
-0. Цветные стартовые кадры • Flow → Image (Nano Banana) • по одному на 05.png, 06.png, 07.png • сохрани как 05_color.png, 06_color.png, 07_color.png
+1. Двор оживает • готово • takes/1.mp4 (4,75 с)
+Из дубля takes/1_raw.mp4 взяты первые 3,75 с, до того как бабушка поворачивается. Первая секунда — неподвижное чёрно-белое фото, затем двор оживает, к 3,5 с цвет полный, звук плавно входит.
 
-Colorize this exact black-and-white photograph. Change only color, keep every pixel of geometry, framing, faces, grain and light identical. Muted natural 1960s film color, slightly faded and warm, not oversaturated: warm pale clay walls, dusty tan ground, olive and deep green leaves, soft pale blue sky. Keep every garment's tone: white stays white, dark stays dark, patterns stay the same. Natural skin tones. Do not add, remove or move anything.
+2. Вдоль стены дома • 8 секунд • Start 05_empty.png • End пустой
 
-Проверь каждый кадр: лица, одежда и постройки на тех же местах. Если что-то сдвинулось или лицо изменилось, повтори.
+2-0. Кадр 05_empty.png • ChatGPT • image = frames/05.png
 
-Кто есть кто. Лица вырезаны из исходных фото в папку refs. Подавай их в Flow → Image как образцы лица.
-- refs/grandmother.png — бабушка друга: белая шапочка, светлый платок, тёмный халат. Сидит у дерева на jarci_kol.jpg.
-- refs/grandfather.png — дедушка друга: тёмная меховая шапка, седая борода, тёмный пиджак.
-- refs/father_patterned_shirt.png — отец друга, герой фильма: рубашка с пёстрым узором.
-- refs/brother_white_shirt.png — брат отца: белая рубашка.
-- refs/sister_left_dark_floral.png — сестра: тёмное платье в цветах.
-- refs/sister_right_light_floral.png — сестра: светлое платье в цветах.
+This is a black-and-white photo of a lane along the adobe wall of our family home. Remove all six people completely and fill in the space naturally with the dusty path, the wall and the trees behind them, as if nobody was ever there. Keep the dog at lower left, the tabby cat by the wall at right and the hens in the distance. Keep everything else exactly the same: the wall, the window, the dry branches on the roof edge, the tree at left, the framing and the light. Then colorize it: muted natural 1960s home movie color, slightly faded and warm: warm pale clay wall, dusty tan path, olive and deep green leaves, a brown-and-white dog, a grey tabby cat, brown and white hens. Fine film grain, wide landscape 16:9. No people, no text.
 
-1-0. Конечный кадр сцены 1 • Flow → Image (Nano Banana) • загрузи 01_color.png и refs/grandmother.png • сохрани как 01_end.png
+Видео:
 
-Image 1 is the yard, image 2 is the face of the grandmother. Create the same yard seen from a few steps closer, after the camera walked forward and slightly to the right toward the elderly woman sitting on the ground beside the small tree at the right of the adobe house. Same house, same small tree with the same curved trunk and branches, same dusty ground and grass. She sits on the very same spot by the trunk, now about twice as large, her whole seated body visible in the right third of the frame, head turned toward the camera with a soft calm smile. Her face is exactly the woman from image 2: same face shape, eyes, wrinkles and age, white cap, light headscarf, dark long robe. Muted natural 1960s film color, slightly faded and warm: warm pale clay walls, dusty tan ground, olive green leaves, pale blue sky. 16:9, film grain, eye-level photo. Only one woman, no other people.
+Muted natural 1960s home movie color, fine film grain. The camera walks slowly forward along the dusty lane beside the long adobe wall of the house, gentle handheld motion at walking pace. The scruffy dog trots out past the lower left corner, paws pattering, and runs ahead down the lane. The tabby cat slips along the foot of the wall on the right and disappears. Hens scratch and peck in the distance under the tree. Leaves stir and dappled sunlight moves on the wall. At the end the camera turns gently toward the open space beyond the end of the wall, where a pond glints between trees. No people at all. One continuous take, no cuts. Soft footsteps on dirt, paws pattering, one short bark, hens clucking, birds, rustling leaves, one distant donkey bray, no speech or music.
 
-Проверь: лицо похоже на refs/grandmother.png, дерево и дом те же, что на 01_color.png, бабушка сидит у ствола.
+3. Водоём и сад за домом • 8 секунд • Start 06_color.png • End пустой
 
-1. Возвращение во двор • 8 секунд • Start 01_color.png • End 01_end.png
+3-0. Кадр 06_color.png • ChatGPT • image = frames/06.png
 
-Muted natural 1960s home movie color, fine film grain. One slow, smooth, continuous dolly shot at constant walking speed across the dusty yard toward the elderly woman sitting on the ground beside the small tree at the right of the adobe house. The movement is spread evenly over the full eight seconds: at four seconds she is still small in the distance, roughly halfway to the final framing, and the camera reaches the final frame only at the very end. The house, the small annex with dry branches on its roof, the doorway and the tree stay the same and only grow with perspective. Leaves stir in a light breeze, the same two hens peck at the left. In the last three seconds she slowly turns her head toward us and smiles softly. She stays seated on the same spot by the trunk the whole time. No cuts, no dissolve, no jump, no zoom, no extra people or animals. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+Colorize this exact black-and-white photograph of our family garden by the pond. Change only color: keep every object, animal, position, the framing and the light the same. Muted natural 1960s home movie color, slightly faded and warm: greenish-brown pond water reflecting the sky, olive and deep green leaves, green and yellow-red apples, green grapes, dark red cherries, dusty tan earth with dappled sunlight, a brown-and-white cow, a grey-brown goat with dark horns, cream-colored sheep. Fine film grain, wide landscape 16:9. No people, no text.
 
-Принят дубль takes/1_raw.mp4. Claude сделал из него takes/1.mp4: первая секунда — неподвижное чёрно-белое фото, затем двор оживает, и к 3,5 с цвет становится полным, звук двора плавно входит. Первая попытка со Start 01.png ч/б дала резкую смену двора и скачок камеры, поэтому цвет в Flow больше не просим. Последний кадр дубля сохранён как frames/01_last.png.
+Видео:
 
-1Б-0. Конечный кадр 1Б • ChatGPT • image 1 = frames/01_last.png, image 2 = refs/grandmother.png • сохрани как 01b_end.png
+Muted natural 1960s home movie color, fine film grain. A slow gentle camera glide along the edge of the small pond behind the house. The water ripples softly and reflects the light. The goat lifts its head and chews, the sheep keep grazing, the cow in the distance flicks her tail. Leaves and hanging grapes sway in a light breeze, a ripe apple drops softly into the grass. At the end the camera slowly tilts up a little to the hanging grapes and cherry branches. No people. One continuous take, no cuts. Soft water lapping, one sheep bleat, a low distant moo, rustling leaves, small birds, no speech or music.
 
-Image 1 is the last frame of our film: the grandmother sitting on the ground under the small tree in the courtyard. Image 2 is her real face from an old family photo. Create the next moment of the same scene: she has stood up and stands on the same spot beside the tree trunk, calm and upright, hands gently clasped in front, looking straight at the camera with a warm soft smile. The camera has stepped back a little so her whole standing figure is visible from head to feet, with her shadow at her feet. Same courtyard, same adobe annex with dry branches on the roof, same wooden door, same tree with the same curved trunk, same light and colors as image 1. Same clothes: white fur cap, light headscarf, dark long robe. Her face must look like the woman in image 2. Muted natural 1960s home movie color, slightly faded and warm, fine film grain, eye-level, wide landscape. Only one woman, no other people, no text.
+4. Прощание с домом • 8 секунд • Start 01_color.png • End пустой
 
-1Б. Бабушка встаёт • 8 секунд • Start frames/01_last.png • End 01b_end.png
+Muted natural 1960s home movie color, fine film grain. The same courtyard and house as in the frame. The camera slowly and smoothly pulls back across the yard, as if walking away while looking back at home. The small figure sitting far away beside the tree at right stays still and tiny in the distance. Leaves stir, the two hens peck, a dog trots across the yard far away, a few sheep and a goat walk slowly along the far edge. Warm late afternoon light. One continuous take, no cuts, no new people. Birds, rustling leaves, hens, a distant bleat, a far-off dog bark, no speech or music.
 
-Muted natural 1960s home movie color, fine film grain. The same single grandmother sitting under the small tree looks at us for two seconds with a soft smile. She rests both hands on her knees, leans forward and slowly rises over about four seconds, with both feet planted on the ground. The camera stays almost still, the framing of the courtyard does not change, and her whole figure stays in frame as she rises, arriving at the final frame. Once upright she pauses and looks into our lens. Her shadow stays attached to her feet. The tree trunk, the annex and the doorway stay fixed. One continuous real-time take, no sliding, no duplication, no dissolve, no jump, no cut. Soft cloth rustle, one footfall on dirt, birds and leaves, a hen clucking far away, no speech or music.
-
-Принят дубль 1Б: takes/1b.mp4 (бабушка встаёт плавно, руками от колен; второй вариант отклонён: полы халата расходятся, ноги враскоряку). Последний кадр: frames/01b_last.png.
-
-2-0. Конечный кадр сцены 2 • ChatGPT • image 1 = frames/01b_last.png, image 2 = refs/grandmother.png, image 3 = refs/grandfather.png • сохрани как 02_end.png
-
-Image 1 is the last frame of our film: the grandmother standing under the small tree in the courtyard. Image 2 is her real face. Image 3 is the grandfather, her husband, from an old family photo. Create the next moment of the same scene: the grandfather has walked in and now stands close beside her, on the left side of her in the picture, both looking straight at the camera with calm warm smiles. The grandmother stays on the same spot by the tree trunk, same pose, same clothes. The grandfather has the face from image 3: same face shape, eyes, grey beard and moustache, same age, a dark fur hat, a dark long coat over a light shirt. The camera has stepped back a little so both whole figures are visible from head to feet. Same courtyard, same annex with dry branches, same wooden door, same tree, same light and colors as image 1. Muted natural 1960s home movie color, slightly faded and warm, fine film grain, eye-level, wide landscape. Only these two people, no text.
-
-2. Встреча • 8 секунд • Start frames/01b_last.png • End 02_end.png
-
-Muted natural 1960s home movie color, fine film grain. The grandmother stands still under the small tree and smiles at us. From the left edge of the frame, beside the adobe annex, the grandfather in his dark fur hat, grey beard and dark coat walks in at a calm elderly pace across the dusty ground and stops close beside her on screen left. They exchange a brief warm glance, then both look straight into our lens and smile softly for the last two seconds, arriving at the final frame. The camera eases back slightly to keep both whole figures in frame. Only these two people. Faces, ages and clothing stay the same. No morphing, duplicates, dissolve or cuts. Soft footsteps on dirt, birds, rustling leaves, quiet hens nearby, no speech or music.
-
-3. Подходят дети • 8 секунд • Extend от дубля 2 • 03.png для сверки состава семьи и одежды
-
-Walk backward steadily to make space on both sides as four adult children walk in from the edges. From the left enter the darker floral dress daughter and white shirt son. From the right enter the light floral dress daughter and patterned shirt son. The elderly couple stay together in the center. All six settle close and smile quietly into the lens. Nobody emerges from behind another body. Single continuous 8-second muted color 1960s family home movie, gentle eye-level handheld camera, real time. Preserve faces, ages, clothing and architecture. No morphing, duplicates, cuts, text or modern objects. Only soft natural outdoor sounds, birds, rustling leaves, quiet hens nearby, no speech or music.
-
-4. Вместе • 8 секунд • Extend от дубля 3 • 04.png для сверки
-
-Hold this living family portrait. A breeze stirs the scarf fringe. The young man at far right glances at his mother, she smiles back. The white shirt brother glances off screen left toward the lane. The others follow his gaze one by one and look left toward a bleating goat. Keep faces visible as the camera pans slightly left. Keep all six present. Single continuous 8-second muted color 1960s family home movie, gentle eye-level handheld camera, real time. Preserve faces, ages, clothing and architecture. No morphing, duplicates, cuts, text or modern objects. Only soft natural outdoor sounds, birds, rustling leaves, quiet hens nearby, no speech or music.
-
-5. Во дворе • 8 секунд • Start 05_color.png • End пустой
-
-Track backward in front of the same six as they walk toward us along the single adobe wall on the right toward the pond behind the house. The couple exchange a smile. A dog runs out past the lower left corner, paws pattering. A tabby slips along the wall on the right. Hens scratch in the distance. One distant donkey bray. At the end the patterned shirt son looks toward the garden and we hear a sheep. Keep faces visible, never follow from behind. Soft footsteps, clucks, leaves. One continuous 8-second muted color 1960s home movie, gentle handheld motion. Preserve identities, clothes and buildings. No speech, music, text, extra people or cuts.
-
-6. Сад за домом • 8 секунд • Start 06_color.png • End пустой
-
-Follow his gaze. Hold the pond and the short patch of dirt ending at the second tree. The garden begins right there. No receding road. A horned goat lifts its head while sheep graze and a cow flicks her tail. Slowly tilt up a little to the hanging grapes and cherry branch, with apple and cherry trees beyond. Water ripples softly. One bleat fading away, a low distant moo, rustling leaves and small birds. One continuous 8-second muted color 1960s handheld home movie. No people, cuts, speech, music or text.
-
-7. Взгляд отца • 8 секунд • Start 07_color.png • End пустой
-
-By the same pond, stay in front of the family. The mother in the white scarf and her son in the patterned shirt at right share a fond glance. He then looks straight back into our lens with a quiet smile of recognition. Ease closer to his face, then slowly fade to black over the last two seconds. Keep the other five in natural three-quarter view. Soft water, leaves and one faraway dog bark fading into birds. One continuous 8-second muted color 1960s handheld family movie. Preserve all six identities and clothes. No turns away, waving, cuts, speech, music or text.
+Монтаж (Claude): 1 → 2 → 3 → 4, звук двора с перекрытиями 0,5–1 с. В последние 3 секунды сцены 4 цвет уходит обратно в чёрно-белое фото, затем плавное затемнение.
