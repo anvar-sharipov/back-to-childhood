@@ -5,7 +5,7 @@
 1. Двор оживает • готово • takes/1.mp4 (4,75 с)
 Из дубля takes/1_raw.mp4 взяты первые 3,75 с, до того как бабушка поворачивается. Первая секунда — неподвижное чёрно-белое фото, затем двор оживает, к 3,5 с цвет полный, звук плавно входит.
 
-0. Крыша дома • ChatGPT • image = frames/01_color.png • сохрани как 01_roof.png
+0. Крыша дома • ChatGPT • image = frames/01_color.png • принят frames/01_roof.png
 Пользователь попросил накрыть дом, как накрывали в 1960-х. На исходном снимке верх стен осыпан и дом выглядит без крыши. После этого кадра сцены 1 и 4 генерируются заново со Start 01_roof.png.
 
 This is our family house in a Central Asian village. Keep the exact same picture: the same framing, house walls, windows, door, the big tree behind, the small tree at right with the tiny seated woman beside it, the hens, the ground and the light. Only finish the roof so the house looks lived-in and properly covered, the way village houses were roofed in the 1960s: a flat earthen roof laid on round poplar beams whose ends stick out a little along the top of the walls, a layer of reed mats, and on top a smooth layer of clay mixed with straw with a slight overhang at the edges. The tops of the walls are neat and even, not crumbling. Keep the pile of dry branches on the small annex roof. Muted natural 1960s home movie color, the same colors as the picture. Do not move or change anything else. Wide landscape 16:9, no text.
@@ -14,7 +14,7 @@ This is our family house in a Central Asian village. Keep the exact same picture
 
 Muted natural 1960s home movie color, fine film grain. One slow, smooth, continuous camera walk forward across the dusty yard toward the adobe house, at constant walking speed over the full eight seconds, drifting very slightly to the left toward the left corner of the house. The house with its flat earthen roof, the big tree behind it and the small tree at right stay solid and only grow with perspective. The tiny figure sitting far away beside the small tree at right stays still with her back to us. Leaves stir in a light breeze, the two hens peck and walk across the yard, a dog trots past in the distance. No cuts, no dissolve, no jump, no zoom, no new people. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog bark, no speech or music.
 
-2. Вдоль стены дома • 8 секунд • Start 05_empty.png • End пустой
+2. Вдоль стены дома • 8 секунд • Start 05_empty.png • End пустой • принят takes/2.mp4 (собака, кошка, в конце угол стены открывает водоём)
 
 2-0. Кадр 05_empty.png • ChatGPT • image = frames/05.png
 
@@ -24,7 +24,7 @@ This is a black-and-white photo of a lane along the adobe wall of our family hom
 
 Muted natural 1960s home movie color, fine film grain. The camera walks slowly forward along the dusty lane beside the long adobe wall of the house, gentle handheld motion at walking pace. The scruffy dog trots out past the lower left corner, paws pattering, and runs ahead down the lane. The tabby cat slips along the foot of the wall on the right and disappears. Hens scratch and peck in the distance under the tree. Leaves stir and dappled sunlight moves on the wall. At the end the camera turns gently toward the open space beyond the end of the wall, where a pond glints between trees. No people at all. One continuous take, no cuts. Soft footsteps on dirt, paws pattering, one short bark, hens clucking, birds, rustling leaves, one distant donkey bray, no speech or music.
 
-3. Водоём и сад за домом • 8 секунд • Start 06_color.png • End пустой
+3. Водоём и сад за домом • 8 секунд • Start 06_color.png • End пустой • принят takes/3.mp4 (коза, бараны, корова, наклон к винограду)
 
 3-0. Кадр 06_color.png • ChatGPT • image = frames/06.png
 
