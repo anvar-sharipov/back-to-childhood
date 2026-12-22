@@ -7,11 +7,25 @@ Colorize this exact black-and-white photograph. Change only color, keep every pi
 
 Проверь каждый кадр: лица, одежда и постройки на тех же местах. Если что-то сдвинулось или лицо изменилось, повтори.
 
-1. Возвращение во двор • 8 секунд • Start 01.png (оригинал, чёрно-белый) • End пустой
+Кто есть кто. Лица вырезаны из исходных фото в папку refs. Подавай их в Flow → Image как образцы лица.
+- refs/grandmother.png — бабушка друга: белая шапочка, светлый платок, тёмный халат. Сидит у дерева на jarci_kol.jpg.
+- refs/grandfather.png — дедушка друга: тёмная меховая шапка, седая борода, тёмный пиджак.
+- refs/father_patterned_shirt.png — отец друга, герой фильма: рубашка с пёстрым узором.
+- refs/brother_white_shirt.png — брат отца: белая рубашка.
+- refs/sister_left_dark_floral.png — сестра: тёмное платье в цветах.
+- refs/sister_right_light_floral.png — сестра: светлое платье в цветах.
 
-The video begins as this exact black-and-white photograph, completely still. Over the first three seconds soft natural 1960s film color slowly seeps into the same image: warm clay walls, dusty tan ground, olive green leaves, pale blue sky, white headscarf, dark dress. Nothing else changes while the color appears. As the color arrives the scene comes to life: leaves stir, the two hens peck, and the camera slowly moves forward and gently right toward the elderly woman seated beside the small tree. She stays seated in the same spot and turns her head slightly toward us. The house, trees and ground stay unchanged. One continuous take, no cuts, no dissolve, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+1-0. Конечный кадр сцены 1 • Flow → Image (Nano Banana) • загрузи 01.png и refs/grandmother.png • сохрани как 01_end.png
 
-Принимай дубль, если первая секунда чёрно-белая и совпадает с фото, цвет проявляется плавно без смены кадра, а бабушка одна и сидит на месте. Если цвет приходит резкой сменой кадра или двор перерисовывается, сгенерируй заново. Обычно нужно несколько попыток. Не подставляй 02.png в End.
+Image 1 is the yard, image 2 is the face of the grandmother. Create the same yard seen from a few steps closer, after the camera walked forward and slightly to the right toward the elderly woman sitting on the ground beside the small tree at the right of the adobe house. Same house, same small tree with the same curved trunk and branches, same dusty ground and grass. She sits on the very same spot by the trunk, now about twice as large, her whole seated body visible in the right third of the frame, head turned toward the camera with a soft calm smile. Her face is exactly the woman from image 2: same face shape, eyes, wrinkles and age, white cap, light headscarf, dark long robe. Muted natural 1960s film color, slightly faded and warm: warm pale clay walls, dusty tan ground, olive green leaves, pale blue sky. 16:9, film grain, eye-level photo. Only one woman, no other people.
+
+Проверь: лицо похоже на refs/grandmother.png, дерево и дом те же, что на 01.png, бабушка сидит у ствола.
+
+1. Возвращение во двор • 8 секунд • Start 01.png (чёрно-белый оригинал) • End 01_end.png
+
+The video begins as this exact black-and-white photograph, completely still. Over the first three seconds soft natural 1960s film color slowly seeps into the image, and by the third second it is in full muted color. As the color arrives the scene comes to life: leaves stir in a light breeze, the two hens peck, and the camera slowly walks forward and gently right toward the elderly woman seated on the ground beside the small tree, arriving at the final frame. She stays seated on the same spot the whole time and slowly turns her head toward us with a soft smile. The house, trees and ground stay solid. One continuous take, no cuts, no dissolve, no second woman. Birds, rustling leaves, soft footsteps on dirt, a hen clucking, a distant dog, no speech or music.
+
+Принимай дубль, если первая секунда чёрно-белая и совпадает с фото, цвет проявляется плавно за 3 секунды, а бабушка одна и сидит на месте.
 
 1Б. Бабушка встаёт • 8 секунд • Extend от дубля 1
 
